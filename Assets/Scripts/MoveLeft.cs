@@ -1,7 +1,9 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class MoveLeft : MonoBehaviour
 {
+
     public float speed = 10f;
 
     private float leftBound = -15;
